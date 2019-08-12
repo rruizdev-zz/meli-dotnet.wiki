@@ -10,7 +10,7 @@ This a simple .NET Core 2.2 solution with three layers:
 * NUnit ([Console](https://nunit.org/download/))
 
 ## How to run it
-After clone this repository, put into and enter these commands:
+After clone this repository, navigate into directory and put these commands:
 
     cd MercadoLibre.Backend.WebApi
     dotnet restore
